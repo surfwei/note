@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: wei-py/lazynote
-          ref: 0f50eef6e0378611ef24a08b1f664a31ff4c5ef4
+          ref: 2435514f6cd5e9ffc3557f9b3700c8f6bec0160f
           persist-credentials: false
           path: renderer
       - uses: oven-sh/setup-bun@v2
