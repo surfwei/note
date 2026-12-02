@@ -30,6 +30,7 @@ jobs:
       - name: Build LazyNote frontend
         working-directory: renderer
         run: |
+          git apply ../source/.github/pages/first-render.patch
           bun install --frozen-lockfile
           bun run build
       - name: Export allowlisted notes
@@ -159,6 +160,8 @@ jobs:
           for name in ('vendor/CARBON-LICENSE', 'LXGW-WenKai-GB-LICENSE.txt'):
               shutil.copyfile(frontend / name, output / name)
           PY
+      - name: Prerender public lists
+        run: python3 source/.github/pages/prerender.py "$RUNNER_TEMP/lazynote-pages"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/lazynote-pages

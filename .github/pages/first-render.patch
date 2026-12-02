@@ -1,0 +1,53 @@
+diff --git a/src/client/main.js b/src/client/main.js
+--- a/src/client/main.js
++++ b/src/client/main.js
+@@ -1,12 +1,21 @@
+ import { createPinia } from 'pinia'
+ import { createApp } from 'vue'
+ import App from './App.vue'
++import { isPublic } from './public-mode.js'
+ import { router } from './router/index.js'
++import { useWorkspace } from './stores/workspace.js'
+ import './styles.css'
+ /** Mount one Vue application with shared state and layout scroll routing.
+  * @type {import('vue').App}
+  */
+ const app = createApp(App)
+-app.use(createPinia())
++const pinia = createPinia()
++app.use(pinia)
+ app.use(router)
+-app.mount('#app')
++
++async function mount() {
++  if (isPublic)
++    await Promise.all([router.isReady(), useWorkspace(pinia).refresh()])
++  app.mount('#app')
++}
++void mount()
+diff --git a/src/client/features/workspace/WorkspacePage.vue b/src/client/features/workspace/WorkspacePage.vue
+--- a/src/client/features/workspace/WorkspacePage.vue
++++ b/src/client/features/workspace/WorkspacePage.vue
+@@ -130,7 +130,8 @@
+   observer = new ResizeObserver(measure)
+   observer.observe(root.value)
+   measure()
+-  void store.refresh()
++  if (!isPublic || (!store.snapshot && !store.error))
++    void store.refresh()
+ }
+ /** Commit both inclusive endpoints from one completed calendar selection.
+  * @param {{start:string,end:string}} range Completed or explicitly cleared range.
+diff --git a/src/client/features/workspace/ReaderPage.vue b/src/client/features/workspace/ReaderPage.vue
+--- a/src/client/features/workspace/ReaderPage.vue
++++ b/src/client/features/workspace/ReaderPage.vue
+@@ -105,7 +105,8 @@
+     : value
+   pending.value = true
+   try {
+-    await store.refresh()
++    if (!isPublic || (!store.snapshot && !store.error))
++      await store.refresh()
+   }
+   finally {
+     if (current === generation)
