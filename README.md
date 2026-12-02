@@ -86,23 +86,19 @@ OPENAI_API_KEY=填写自己的密钥
 
 ## 6. 公开发布博客与收藏
 
-本机网页和公开站点是两回事。公开站点保留「博客」「收藏」及年月分组，没有「待办」。`publish.txt` 每行填写一个允许公开的 `blogs/年/月/*.md` 或 `links/年/月/*.md` 归档路径。选中的博客原始 `.md` 按原路径完整上传到 GitHub，收藏只公开标题、标签和原文链接。
+本机网页和公开站点是两回事。公开站点保留「博客」「收藏」及年月分组，没有「待办」。`publish.txt` 每行填写一个允许公开的 `blogs/年/月/*.md` 或 `links/年/月/*.md` 归档路径。站点展示选中博客的渲染正文，收藏只公开标题、标签和原文链接。
 
-在本目录导出到独立发布仓库：
+本仓库的 `master` 推送会触发 GitHub Actions。工作流先按 `publish.txt` 导出到临时目录，再校验并部署到 Pages；不会把整个笔记目录部署到站点。
+
+要在本机预览或审查导出结果，可以运行：
 
 ```sh
 lazynote publish "$HOME/Documents/note-public"
 ```
 
-`lazynote init` 会补齐当前目录的 `.github/workflows/pages.yml`，也会升级 LazyNote 以前生成的模板。自定义工作流保留，不会提交或推送。
+如果另设发布仓库，只推送这个导出结果，不要让源仓库和导出目录同时推送到同一远程分支。无需提交 `site/` 或生成好的 `index.html`。`lazynote init` 会补齐缺失的默认工作流，保留本仓库的自定义工作流。
 
-公开仓库保存选中博客的原始 Markdown、公开网页数据、博客引用的图片，以及 `.github/workflows/pages.yml`。推送到 `master` 后，GitHub Actions 构建并部署网页；原始 Markdown 留在 GitHub 仓库。无需提交 `site/` 或生成好的 `index.html`，**不要把整个 `life` 推到公开仓库。**
-
-首次设置 [wei-py/note](https://github.com/wei-py/note)：
-
-1. 在 **Settings → General → Default branch** 保持默认分支为 `master`。
-2. 在 **Settings → Pages**，将 **Source** 设为 **GitHub Actions**。不需要选模板。
-3. 若需要手动部署，到 [Actions → Publish LazyNote site](https://github.com/wei-py/note/actions/workflows/pages.yml) 点 **Run workflow**，选 `master`。成功后访问 [公开站点](https://wei-py.github.io/note/)；以后推送到 `master` 会自动部署。
+首次部署时，在 [Settings → Pages](https://github.com/surfwei/note/settings/pages) 将 **Source** 设为 **GitHub Actions**。也可以在 [Actions → Publish LazyNote site](https://github.com/surfwei/note/actions/workflows/pages.yml) 点 **Run workflow**，选择 `master` 手动部署。
 
 公开仓库的提交历史同样可见。不要提交原始收藏正文、周报或草稿；替换分支也不能撤回已下载的副本。
 
