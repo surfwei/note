@@ -197,7 +197,7 @@ msg=$(
 
 if [ -z "$msg" ]; then
   msg=$(
-    grep -v '^[[:space:]]*$' "$raw_file" \
+    awk '/[^[:space:]]/' "$raw_file" \
       | tail -n 1 \
       | sed 's/^["`'"'"' ]*//; s/["`'"'"' ]*$//' \
       || true
