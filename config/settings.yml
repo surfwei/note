@@ -1,0 +1,9 @@
+webPort: 4310
+settingPort: 4320
+timeZone: Asia/Shanghai
+language: zh-CN
+home: home
+theme: system
+fontSize: 18
+lineWidth: 760
+density: comfortable

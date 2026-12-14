@@ -1,0 +1,20 @@
+# 笔记、博客、收藏和附件共用黑名单。新增归档默认可公开。
+exclude:
+  - notes/
+  - "links/2026/11/Allo, your friendly neighborhood font-f53b77e4-39a2-46ba-9e80-8b4c4d7b8418.md"
+  - "links/2026/11/ArtCraft — Capable open source tools-6075a1f6-63af-4839-b361-36967963c26e.md"
+  - "links/2026/11/GitHub - DIYgod-pinky- Let AI use your iPhone or Android pho-eececeb3-7857-4218-9482-73e1bd3654cb.md"
+  - "links/2026/11/GitHub - lxgw-LxgwWenkaiTC- The Traditional Chinese Edition -5359f114-8976-45f3-b9cc-cb7f795a9c11.md"
+  - "links/2026/11/GitHub - maplexrain-unyra- 归一 Unyra · 探索式学习：本地优先的 AI 学习辅助桌面应-be731bac-0e2e-42fd-9ac3-72218b578f66.md"
+  - "links/2026/11/GitHub - rockythink-omp-settings-zh- Simplified Chinese sett-29d5adbe-9210-4975-b9d4-c054704025e8.md"
+  - "links/2026/11/GitHub - systemchester-FrameRonin- spritesheettool-90540b0b-2bfe-46a0-8081-59321e640840.md"
+  - "links/2026/11/LearnHarness - Agent harness for learning-8b5416a0-8ad4-4c8d-89b2-52602f2101f0.md"
+  - "links/2026/11/omarchy-default-bash-aliases at quattro · omacom-omarchy-ad5e6640-3819-466f-bb73-8a1e1513c9ca.md"
+  - "links/2026/11/raea- the free AI video and game engine for coding agents-a18366e3-ee2f-48ad-abc0-cb78f6d2fc32.md"
+  - "links/2026/12/GitHub - HKUDS-Game-Anything- Game-Anything- Play Games. Lea-c6b97410-0d31-43a2-8ca4-9294646ea746.md"
+  - "links/2026/12/GitHub - Tobi1chi-arch-grower- 渐进式架构推演引擎 (Autoregressive Arc-61fa580d-29e0-4b92-be22-5e125c95b898.md"
+  - "links/2026/12/GitHub - XinaTian-MROffice- MR Office is now part of MRNote -325dc046-a623-4d7c-bc40-b714c09c26fd.md"
+  - "links/2026/12/GitHub - arifaydin12-medieval-quest-rpg- Browser RPG in vani-47e7c6a0-4156-42a6-9b13-cc6b7cd28cbc.md"
+  - "links/2026/12/GitHub - modelcontextprotocol-inspector- Deterministic testi-1f409b7f-6f95-4bb4-8974-1ec1b51f0c2c.md"
+  - "links/2026/12/pushplus(推送加)-微信消息推送平台-多渠道API消息推送服务-8f1042ce-9da4-4990-a99c-88a6c6e6fb01.md"
+  - "links/2026/12/zlib- a Z-Library CLI for your terminal and AI agents-7185307d-1396-4dfa-bb04-7f800cc4b55b.md"
