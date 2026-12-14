@@ -76,10 +76,7 @@ import { Dictionaries } from "../enum"
 export type Key = string
 export type expire = Dictionaries.permanent | number
 
-export interface Data<T> {
-  value: T
-  [Dictionaries.expire]: Dictionaries.expire | number
-}
+export interface Data<T> { value: T; [Dictionaries.expire]: Dictionaries.expire | number }
 
 export interface Result<T> {
   message: string
@@ -105,10 +102,7 @@ import { Dictionaries } from "./enum"
 export class Storage implements StorageCls {
   // 存储：key + value + 过期时间（默认永久）
   public set<T = any>(key: Key, value: T, expire: expire = Dictionaries.permanent) {
-    const data = {
-      value,
-      [Dictionaries.expire]: expire
-    }
+    const data = { value, [Dictionaries.expire]: expire }
     localStorage.setItem(key, JSON.stringify(data))
   }
 

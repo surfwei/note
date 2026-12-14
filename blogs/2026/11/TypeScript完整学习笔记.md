@@ -1187,9 +1187,7 @@ interface EventFace {
   once: (name: string, fn: Function) => void         // 只执行一次
 }
 
-interface List {
-  [key: string]: Array<Function>
-}
+interface List { [key: string]: Array<Function> }
 ```
 
 ---
@@ -1625,9 +1623,7 @@ type test = Pick<User, 'age'>
 // { age?: number }
 
 // 原理
-type CustomPick<T, K extends keyof T> = {
-  [P in K]: T[P]
-}
+type CustomPick<T, K extends keyof T> = { [P in K]: T[P] }
 ```
 
 ### Exclude（排除）
@@ -1712,9 +1708,7 @@ let obj: Record<Key, Value> = {
 ### Record 源码
 
 ```typescript
-type CustomRecord<K extends keyof any, T> = {
-  [P in K]: T
-}
+type CustomRecord<K extends keyof any, T> = { [P in K]: T }
 ```
 
 > `keyof any` 返回 `string | number | symbol`，正好是对象 key 允许的所有类型。
@@ -2299,10 +2293,7 @@ import { Dictionaries } from "../enum"
 export type Key = string
 export type expire = Dictionaries.permanent | number
 
-export interface Data<T> {
-  value: T
-  [Dictionaries.expire]: Dictionaries.expire | number
-}
+export interface Data<T> { value: T; [Dictionaries.expire]: Dictionaries.expire | number }
 
 export interface Result<T> {
   message: string
@@ -2328,10 +2319,7 @@ import { Dictionaries } from "./enum"
 export class Storage implements StorageCls {
   // 存储：key + value + 过期时间（默认永久）
   public set<T = any>(key: Key, value: T, expire: expire = Dictionaries.permanent) {
-    const data = {
-      value,
-      [Dictionaries.expire]: expire
-    }
+    const data = { value, [Dictionaries.expire]: expire }
     localStorage.setItem(key, JSON.stringify(data))
   }
 

@@ -54,9 +54,7 @@ let obj: Record<Key, Value> = {
 ### Record 源码
 
 ```typescript
-type CustomRecord<K extends keyof any, T> = {
-  [P in K]: T
-}
+type CustomRecord<K extends keyof any, T> = { [P in K]: T }
 ```
 
 > `keyof any` 返回 `string | number | symbol`，正好是对象 key 允许的所有类型。

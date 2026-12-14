@@ -94,9 +94,7 @@ type test = Pick<User, 'age'>
 // { age?: number }
 
 // 原理
-type CustomPick<T, K extends keyof T> = {
-  [P in K]: T[P]
-}
+type CustomPick<T, K extends keyof T> = { [P in K]: T[P] }
 ```
 
 ### Exclude（排除）

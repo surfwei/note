@@ -61,9 +61,7 @@ interface EventFace {
   once: (name: string, fn: Function) => void         // 只执行一次
 }
 
-interface List {
-  [key: string]: Array<Function>
-}
+interface List { [key: string]: Array<Function> }
 ```
 
 ---
