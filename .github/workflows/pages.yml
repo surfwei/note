@@ -23,7 +23,7 @@ jobs:
       - name: Export with LazyNote from npm
         run: |
           test -s config/publish.yml
-          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-audit --no-fund lazynote@1.1.0
+          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts --no-audit --no-fund lazynote@1.1.1
           git init --quiet "$RUNNER_TEMP/publication"
           "$RUNNER_TEMP/cli/node_modules/.bin/lazynote" publish "$RUNNER_TEMP/publication"
       - name: Assemble Pages artifact
@@ -48,7 +48,8 @@ jobs:
               raise SystemExit('Re-export with the current LazyNote version')
           expected = {path: sha for path, sha in manifest['files'].items() if path.startswith('site/')}
           if not {'site/index.html', 'site/site.css', 'site/sitemap.xml', 'site/search/index.html',
-                  'site/publication-search.js', 'site/search.js'} <= expected.keys():
+                  'site/publication-search.js', 'site/search.js', 'site/reader.js', 'site/library.json',
+                  'site/favicon.svg', 'site/vendor/CARBON-LICENSE'} <= expected.keys():
               raise SystemExit('Missing static site manifest entries')
 
           output = Path(os.environ['RUNNER_TEMP']) / 'lazynote-pages'
@@ -56,9 +57,8 @@ jobs:
           root = Path('site')
           allowed = re.compile(
               r'(?:[\w-]+/)*index[.]html|sitemap[.]xml|site[.]css|'
-              r'(?:publication-)?search[.]js|'
+              r'(?:publication-)?search[.]js|reader[.]js|library[.]json|favicon[.]svg|vendor/CARBON-LICENSE|'
               r'assets/[a-f0-9]{64}[.](?:png|jpg|gif|webp|avif)|'
-              r'fonts/ibm-plex-(?:sans|mono)-latin-(?:400|600)-normal[.]woff2|'
               r'IBM-Plex(?:-Mono)?-LICENSE[.]txt'
           )
 
