@@ -465,10 +465,10 @@ git push --force-with-lease
 
 ## 情况 9：他把不该提交的文件提交了
 
-比如：
+比如（这里用 `project.env` 代表项目的环境变量文件，请换成实际文件名）：
 
 ```text
-.env
+project.env
 node_modules
 dist
 target
@@ -481,14 +481,14 @@ target
 从 Git 暂存/版本里移除，但保留本地文件：
 
 ```bash
-git rm --cached .env
+git rm --cached project.env
 git commit -m "chore: remove env file from git"
 ```
 
 然后加 `.gitignore`：
 
 ```bash
-echo ".env" >> .gitignore
+echo "project.env" >> .gitignore
 git add .gitignore
 git commit -m "chore: update gitignore"
 ```
@@ -664,7 +664,7 @@ git push origin recover/xxx
 禁止 force push 公共分支
 禁止本地长期不更新 develop
 禁止一个分支做多个需求
-禁止把 .env、密钥、node_modules 提交上来
+禁止把环境变量文件、密钥、node_modules 提交上来
 禁止没有 Review 就合并
 ```
 
@@ -726,7 +726,7 @@ git status
 [ ] 我确认当前分支不是 main/develop/release
 [ ] 我已经 git pull/rebase 最新 develop
 [ ] 我本地测试通过
-[ ] 我没有提交 .env、密钥、日志、大文件
+[ ] 我没有提交环境变量文件、密钥、日志、大文件
 [ ] commit message 符合规范
 [ ] MR 目标分支正确
 [ ] MR 描述写清楚改了什么
