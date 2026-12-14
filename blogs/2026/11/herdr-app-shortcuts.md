@@ -41,7 +41,7 @@ cover: /assets/default-cover.jpg
 
 这篇记录我在 macOS 上的 Herdr app 快捷键配置，方便以后查阅和迁移。前面按使用场景整理，最后放一份完整的 `keys.json`，需要时可以直接复制。
 
-配置文件位于 `~/.config/herdr-app/keys.json`，修改后会实时生效，不需要重启应用。本文记录的是 2026-11-13 的配置，后续修改不会自动同步到文章。
+配置文件位于 `~/.config` 下的 `herdr-app/keys.json`，修改后会实时生效，不需要重启应用。本文记录的是 2026-11-13 的配置，后续修改不会自动同步到文章。
 
 符号：Cmd = ⌘，Ctrl = ⌃，Alt = Option / ⌥，Shift = ⇧。方向键用 ←、→、↑、↓ 表示。
 
@@ -127,7 +127,7 @@ cover: /assets/default-cover.jpg
 
 ## 完整配置（可直接复制）
 
-下面是我的完整配置。使用前先备份自己的 `~/.config/herdr-app/keys.json`，再将代码块整体复制进去；这会替换原文件的全部快捷键绑定。`cycle-tabs` 相关快捷键仍依赖对应 mod。
+下面是我的完整配置。使用前先备份上文的 `keys.json`，再将代码块整体复制进去；这会替换原文件的全部快捷键绑定。`cycle-tabs` 相关快捷键仍依赖对应 mod。
 
 ```json
 {

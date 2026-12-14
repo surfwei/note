@@ -60,10 +60,10 @@ mise 主要解决三个问题：
 
 ## 2. 当前这台 Mac 的配置
 
-当前全局配置文件：
+当前全局配置文件位于 `~/.config` 目录下，相对路径为：
 
 ```text
-~/.config/mise/config.toml
+mise/config.toml
 ```
 
 当前版本：
@@ -314,7 +314,7 @@ pnpm --version
 
 ```text
 项目目录中的 mise.toml
-    > 用户全局 ~/.config/mise/config.toml
+    > 用户全局配置（见第 2 节）
     > 系统 PATH 中的其他安装
 ```
 
@@ -329,7 +329,7 @@ git add mise.toml
 git commit -m "chore: pin development tool versions"
 ```
 
-不要把 `~/.config/mise/config.toml` 提交到某个项目；它是个人机器的全局配置。
+不要把用户目录下的全局 `mise/config.toml` 提交到某个项目；它是个人机器的全局配置。
 
 ---
 

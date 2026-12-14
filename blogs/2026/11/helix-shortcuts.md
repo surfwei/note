@@ -26,7 +26,7 @@ tags:
 ---
 # Helix 快捷键速查
 
-根据 `/Users/wx/.config/helix/config.toml`、本机 Helix 25.07.1 内置教程及 Herdr 快捷键文档整理，记录日期：2026-11-13。此文档为配置快照，不会自动同步。自定义键位完整列出；默认键位仅摘录常用项。
+根据 `~/.config` 下的 `helix/config.toml`、本机 Helix 25.07.1 内置教程及 Herdr 快捷键文档整理，记录日期：2026-11-13。此文档为配置快照，不会自动同步。自定义键位完整列出；默认键位仅摘录常用项。
 
 ## 按键与模式说明
 
@@ -87,7 +87,7 @@ Herdr 的终端快捷键将 `Cmd+D` 转发为 `F12`；Helix 在普通、选择�
 3. 重复按以增加匹配选区，再按 `c` 输入替换内容。
 4. 按 Esc 返回普通模式，按 `,` 仅保留主选区。
 
-`Cmd+D` 在 Shell 中也会发送 F12，不会发送原本可能表示 EOF 的 Ctrl+D。Herdr 侧详见 [Herdr app 快捷键](../../../herdr-app-shortcuts.md)。
+`Cmd+D` 在 Shell 中也会发送 F12，不会发送原本可能表示 EOF 的 Ctrl+D。Herdr 侧详见 [Herdr app 快捷键](./herdr-app-shortcuts.md)。
 
 ## 常用默认键位
 
@@ -190,9 +190,9 @@ Herdr 的终端快捷键将 `Cmd+D` 转发为 `F12`；Helix 在普通、选择�
 
 ## 来源与维护
 
-- 自定义配置：`/Users/wx/.config/helix/config.toml`。仅记录生效项，未把注释中的示例映射当成快捷键。
+- 自定义配置：`~/.config` 下的 `helix/config.toml`。仅记录生效项，未把注释中的示例映射当成快捷键。
 - 默认操作：本机 Helix 25.07.1 的 `runtime/tutor`；终端运行 `hx --tutor` 可进入交互教程。
-- Herdr 转发：[herdr-app-shortcuts.md](../../../herdr-app-shortcuts.md)。
+- Herdr 转发：[herdr-app-shortcuts.md](./herdr-app-shortcuts.md)。
 - 修改配置后需同步更新此文档。本文为配置和教程核对结果，未逐项实测终端按键传递；Alt、F12 等能否送达仍取决于终端设置。
 
 <!-- lazynote:end -->
