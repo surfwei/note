@@ -32,7 +32,7 @@ tags:
 
 这份 Zed 配置以 VSCode 基础键位搭配 Helix 模式，使用深色主题、相对行号和中文字体回退；格式化交给手动操作，代码诊断、编辑预测和 Agent 则保持开启。下面整理各部分设置、常用键位，以及文末可以完整复制的两个配置文件。
 
-配置来自 `~/.config/zed/settings.json` 和 `~/.config/zed/keymap.json`，只整理有效内容，不包含注释和备份。这是一份静态快照，不会自动同步，也不包含 Zed 默认配置、项目级覆盖或系统快捷键。命令可能依赖版本、扩展和平台，未逐项实测。
+配置来自 `~/.config` 下的 `zed/settings.json` 和 `zed/keymap.json`，只整理有效内容，不包含注释和备份。这是一份静态快照，不会自动同步，也不包含 Zed 默认配置、项目级覆盖或系统快捷键。命令可能依赖版本、扩展和平台，未逐项实测。
 
 阅读快捷键时，`cmd` 是 macOS Command，`ctrl` 是 Control，`alt` 是 Option；空格表示依次按键，例如 `j k`。大写 `H`、`L`、`G` 保留配置原义，不等同于小写。虽然配置保留了 Vim context，但当前启用的是 `helix_mode: true`、`vim_mode: false`；具体能否触发仍取决于焦点、模式和菜单状态。
 
@@ -62,7 +62,7 @@ CLI 默认新窗口打开；底部 dock 占全宽。大纲与 Agent 在右侧，
 
 全局 formatter 为 `auto`，但保存格式化关闭；格式化流程配置 `source.fixAll.eslint: true`。Vue.js、TypeScript、JavaScript 各自用 `formatter: []` 覆盖全局自动 formatter，并分别启用 ESLint 修复动作。不要据此认为保存会自动格式化，也不要把空 formatter 列表等同于删除代码动作；具体动作需 ESLint/LSP 支持。JSON 的语言覆盖为空对象。
 
-ESLint 工作目录模式为 `auto`。将 `.uvue`、`.vue` 识别为 Vue.js，`.uts` 识别为 TypeScript；关闭 Vue 扩展自动更新。扫描额外包含 `.env`、`.env*`，这只是包含规则，不代表本文读取了这些文件；共享上下文时应注意其中的敏感内容。
+ESLint 工作目录模式为 `auto`。将 `.uvue`、`.vue` 识别为 Vue.js，`.uts` 识别为 TypeScript；关闭 Vue 扩展自动更新。扫描额外包含以点号开头、后接 `env` 的环境文件及其变体，这只是包含规则，不代表本文读取了这些文件；共享上下文时应注意其中的敏感内容。
 
 ### 提示与诊断
 
@@ -129,7 +129,7 @@ Shell 为 `/bin/zsh`；字体 `FiraMono Nerd Font`、字号 18、字重 400；�
 
 ## 可完整复制的 settings.json
 
-以下是完整用户设置，可复制到 `~/.config/zed/settings.json`。保留全部有效键和值，仅移除注释、调整排版；未省略敏感值，也不包含默认设置。JSON 是合法 JSONC。
+以下是完整用户设置，可复制到上述 `settings.json`。保留全部有效键和值，仅移除注释、调整排版；未省略敏感值，也不包含默认设置。JSON 是合法 JSONC。匹配规则里的 `\u002e` 是 JSON 对英文句点的写法，解析后仍是 `.`，可直接复制。
 
 ```jsonc
 {
@@ -268,7 +268,7 @@ Shell 为 `/bin/zsh`；字体 `FiraMono Nerd Font`、字号 18、字重 400；�
   "agent_servers": { "pi-acp": { "type": "registry" }, "codex-acp": { "type": "registry" }, "opencode": { "type": "registry" } },
   "auto_update_extensions": { "vue": false },
   "file_types": { "Vue.js": ["**/*.uvue", "**/*.vue"], "TypeScript": ["**/*.uts"] },
-  "file_scan_inclusions": ["**/.env", "**/.env*"],
+  "file_scan_inclusions": ["**/\u002eenv", "**/\u002eenv*"],
   "terminal": {
     "shell": { "program": "/bin/zsh" },
     "font_size": 18.0,
@@ -287,7 +287,7 @@ Shell 为 `/bin/zsh`；字体 `FiraMono Nerd Font`、字号 18、字重 400；�
 
 ## 可完整复制的 keymap.json
 
-以下是完整用户键位，可复制到 `~/.config/zed/keymap.json`。保留原块顺序、重复项、空 bindings、所有 context、动作参数与 unbind；仅移除注释。
+以下是完整用户键位，可复制到上述 `keymap.json`。保留原块顺序、重复项、空 bindings、所有 context、动作参数与 unbind；仅移除注释。
 
 ```jsonc
 [
