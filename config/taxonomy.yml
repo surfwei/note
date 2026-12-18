@@ -1,39 +1,102 @@
-categories: []
 tags:
-  [
-    { name: 微信文章, slug: 微信文章, aliases: [] },
-    { name: 开源软件, slug: 开源软件, aliases: [] },
-    { name: guide, slug: guide, aliases: [] },
-    { name: TypeScript, slug: typescript, aliases: [] },
-    { name: frontend, slug: frontend, aliases: [] },
-    { name: cheatsheet, slug: cheatsheet, aliases: [] },
-    { name: AI工具, slug: ai工具, aliases: [] },
-    { name: 命令行工具, slug: 命令行工具, aliases: [] },
-    { name: 跨平台框架, slug: 跨平台框架, aliases: [] },
-    { name: 免费工具, slug: 免费工具, aliases: [] },
-    { name: 前端开发, slug: 前端开发, aliases: [] },
-    { name: 设备管理, slug: 设备管理, aliases: [] },
-    { name: 浏览器应用, slug: 浏览器应用, aliases: [] },
-    { name: 桌面自动化, slug: 桌面自动化, aliases: [] },
-    { name: AI Agent, slug: ai-agent, aliases: [] },
-    { name: generics, slug: generics, aliases: [] },
-    { name: 性能优化, slug: 性能优化, aliases: [] },
-    { name: config, slug: config, aliases: [] },
-    { name: MCP, slug: mcp, aliases: [] },
-    { name: 视频工具, slug: 视频工具, aliases: [] },
-    { name: 移动应用, slug: 移动应用, aliases: [] },
-    { name: 多语言, slug: 多语言, aliases: [] },
-    { name: 移动应用开发, slug: 移动应用开发, aliases: [] },
-    { name: 互联网服务, slug: 互联网服务, aliases: [] },
-    { name: 快捷键, slug: 快捷键, aliases: [] },
-    { name: 浏览器自动化, slug: 浏览器自动化, aliases: [] },
-    { name: 沙盒环境, slug: 沙盒环境, aliases: [] },
-    { name: 设计系统, slug: 设计系统, aliases: [] },
-    { name: 学习工具, slug: 学习工具, aliases: [] },
-    { name: DIY构建, slug: diy构建, aliases: [] },
-    { name: infer, slug: infer, aliases: [] },
-    { name: vue3, slug: vue3, aliases: [] },
-    { name: workflow, slug: workflow, aliases: [] }
-  ]
+  - name: 微信文章
+    slug: 微信文章
+    aliases: []
+  - name: 开源软件
+    slug: 开源软件
+    aliases: []
+  - name: guide
+    slug: guide
+    aliases: []
+  - name: TypeScript
+    slug: typescript
+    aliases: []
+  - name: frontend
+    slug: frontend
+    aliases: []
+  - name: cheatsheet
+    slug: cheatsheet
+    aliases: []
+  - name: AI工具
+    slug: ai工具
+    aliases: []
+  - name: 命令行工具
+    slug: 命令行工具
+    aliases: []
+  - name: 跨平台框架
+    slug: 跨平台框架
+    aliases: []
+  - name: 免费工具
+    slug: 免费工具
+    aliases: []
+  - name: 前端开发
+    slug: 前端开发
+    aliases: []
+  - name: 设备管理
+    slug: 设备管理
+    aliases: []
+  - name: 浏览器应用
+    slug: 浏览器应用
+    aliases: []
+  - name: 桌面自动化
+    slug: 桌面自动化
+    aliases: []
+  - name: AI Agent
+    slug: ai-agent
+    aliases: []
+  - name: generics
+    slug: generics
+    aliases: []
+  - name: 性能优化
+    slug: 性能优化
+    aliases: []
+  - name: config
+    slug: config
+    aliases: []
+  - name: MCP
+    slug: mcp
+    aliases: []
+  - name: 视频工具
+    slug: 视频工具
+    aliases: []
+  - name: 移动应用
+    slug: 移动应用
+    aliases: []
+  - name: 多语言
+    slug: 多语言
+    aliases: []
+  - name: 移动应用开发
+    slug: 移动应用开发
+    aliases: []
+  - name: 互联网服务
+    slug: 互联网服务
+    aliases: []
+  - name: 快捷键
+    slug: 快捷键
+    aliases: []
+  - name: 浏览器自动化
+    slug: 浏览器自动化
+    aliases: []
+  - name: 沙盒环境
+    slug: 沙盒环境
+    aliases: []
+  - name: 设计系统
+    slug: 设计系统
+    aliases: []
+  - name: 学习工具
+    slug: 学习工具
+    aliases: []
+  - name: DIY构建
+    slug: diy构建
+    aliases: []
+  - name: infer
+    slug: infer
+    aliases: []
+  - name: vue3
+    slug: vue3
+    aliases: []
+  - name: workflow
+    slug: workflow
+    aliases: []
 disabled: []
 threshold: 3
